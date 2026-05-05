@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: yuanshen_mq_client
+
+logging:
+  level:
+    com.test: debug

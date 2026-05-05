@@ -1,0 +1,81 @@
+{
+  "groups": [
+    {
+      "name": "yuanshen.mq",
+      "type": "com.yuanshen.mq.properties.MqClientProperties",
+      "sourceType": "com.yuanshen.mq.properties.MqClientProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "yuanshen.mq.client.ack-message-consumer-retry-count",
+      "type": "java.lang.Integer",
+      "description": "消费者最大重试次数，-1为无限次重试(只在ack消息有效)",
+      "sourceType": "com.yuanshen.mq.properties.MqClientProperties",
+      "defaultValue": -1
+    },
+    {
+      "name": "yuanshen.mq.client.ack-message-consumer-timeout",
+      "type": "java.lang.Integer",
+      "description": "消费者消费的超时时间，超时后会进行重试(只在ack消息有效)",
+      "sourceType": "com.yuanshen.mq.properties.MqClientProperties",
+      "defaultValue": 1000
+    },
+    {
+      "name": "yuanshen.mq.client.ack-message-producer-retry-count",
+      "type": "java.lang.Integer",
+      "description": "生产者最大重试次数（只在ack消息有效）",
+      "sourceType": "com.yuanshen.mq.properties.MqClientProperties",
+      "defaultValue": 3
+    },
+    {
+      "name": "yuanshen.mq.client.ack-message-producer-retry-time",
+      "type": "java.lang.Integer",
+      "description": "生产者发送失败后再次发送的时间间隔，单位毫秒 (只在ack消息有效)",
+      "sourceType": "com.yuanshen.mq.properties.MqClientProperties",
+      "defaultValue": 1000
+    },
+    {
+      "name": "yuanshen.mq.client.ack-message-producer-time-out",
+      "type": "java.lang.Integer",
+      "description": "生产者发送消息的时间，超时后会进行重试，单位毫秒 (只在ack消息有效)",
+      "sourceType": "com.yuanshen.mq.properties.MqClientProperties",
+      "defaultValue": 1000
+    },
+    {
+      "name": "yuanshen.mq.broker.host",
+      "type": "java.lang.String",
+      "description": "broker端的ip地址",
+      "sourceType": "com.yuanshen.mq.properties.MqClientProperties",
+      "defaultValue": "localhost"
+    },
+    {
+      "name": "yuanshen.mq.broker.port",
+      "type": "java.lang.Integer",
+      "description": "broker端的端口",
+      "sourceType": "com.yuanshen.mq.properties.MqClientProperties",
+      "defaultValue": 9000
+    },
+    {
+      "name": "yuanshen.mq.server.host",
+      "type": "java.lang.String",
+      "description": "server端的ip地址",
+      "sourceType": "com.yuanshen.mq.properties.MqClientProperties",
+      "defaultValue": "localhost"
+    },
+    {
+      "name": "yuanshen.mq.server.port",
+      "type": "java.lang.Integer",
+      "description": "server端的端口",
+      "sourceType": "com.yuanshen.mq.properties.MqClientProperties",
+      "defaultValue": 8000
+    },
+    {
+      "name": "yuanshen.mq.client.ack-message-consumer-retry-time",
+      "type": "java.lang.Integer",
+      "description": "消费者消费失败后再次发送的时间间隔，单位毫秒 (只在ack消息有效)",
+      "sourceType": "com.yuanshen.mq.properties.MqClientProperties",
+      "defaultValue": 100
+    }
+  ]
+}
